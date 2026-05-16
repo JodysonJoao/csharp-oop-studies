@@ -1,0 +1,14 @@
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\bin\Debug\net10.0\QuartoExercicio.exe
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\bin\Debug\net10.0\QuartoExercicio.deps.json
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\bin\Debug\net10.0\QuartoExercicio.runtimeconfig.json
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\bin\Debug\net10.0\QuartoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\bin\Debug\net10.0\QuartoExercicio.pdb
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.AssemblyInfoInputs.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.AssemblyInfo.cs
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.csproj.CoreCompileInputs.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\refint\QuartoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.pdb
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\QuartoExercicio.genruntimeconfig.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuartoExercicio\QuartoExercicio\obj\Debug\net10.0\ref\QuartoExercicio.dll

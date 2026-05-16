@@ -1,0 +1,14 @@
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\bin\Debug\net10.0\QuintoExercicio.exe
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\bin\Debug\net10.0\QuintoExercicio.deps.json
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\bin\Debug\net10.0\QuintoExercicio.runtimeconfig.json
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\bin\Debug\net10.0\QuintoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\bin\Debug\net10.0\QuintoExercicio.pdb
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.AssemblyInfoInputs.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.AssemblyInfo.cs
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.csproj.CoreCompileInputs.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\refint\QuintoExercicio.dll
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.pdb
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\QuintoExercicio.genruntimeconfig.cache
+C:\Meus Estudos\C# COMPLETO Programação Orientada a Objetos\Exercicios\Sessão 3\QuintoExercicio\QuintoExercicio\obj\Debug\net10.0\ref\QuintoExercicio.dll

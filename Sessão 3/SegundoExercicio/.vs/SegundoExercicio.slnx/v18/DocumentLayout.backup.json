@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Meus Estudos\\C# COMPLETO Programa\u00E7\u00E3o Orientada a Objetos\\Exercicios\\Sess\u00E3o 3\\SegundoExercicio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FA8A4AF-F1E0-48B0-AA86-D9BD3952E3A6}|SegundoExercicio\\SegundoExercicio.csproj|c:\\meus estudos\\c# completo programa\u00E7\u00E3o orientada a objetos\\exercicios\\sess\u00E3o 3\\segundoexercicio\\segundoexercicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FA8A4AF-F1E0-48B0-AA86-D9BD3952E3A6}|SegundoExercicio\\SegundoExercicio.csproj|solutionrelative:segundoexercicio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Meus Estudos\\C# COMPLETO Programa\u00E7\u00E3o Orientada a Objetos\\Exercicios\\Sess\u00E3o 3\\SegundoExercicio\\SegundoExercicio\\Program.cs",
+              "RelativeDocumentMoniker": "SegundoExercicio\\Program.cs",
+              "ToolTip": "C:\\Meus Estudos\\C# COMPLETO Programa\u00E7\u00E3o Orientada a Objetos\\Exercicios\\Sess\u00E3o 3\\SegundoExercicio\\SegundoExercicio\\Program.cs",
+              "RelativeToolTip": "SegundoExercicio\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T19:33:55.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
